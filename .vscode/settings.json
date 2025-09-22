@@ -1,0 +1,14 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\Lidia\\esp\\v5.5.1\\esp-idf",
+  "idf.toolsPathWin": "c:\\Espressif\\esp-idf\\tools",
+  "idf.pythonInstallPath": "c:\\Espressif\\esp-idf\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.associations": {
+    "task.h": "c",
+    "esp_chip_info.h": "c",
+    "touch_pad.h": "c",
+    "freertos.h": "c"
+  },
+  "idf.portWin": "COM6",
+  "idf.flashType": "UART"
+}
